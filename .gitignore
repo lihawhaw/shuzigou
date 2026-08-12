@@ -1,0 +1,22 @@
+# 依赖目录
+node_modules/
+
+# 构建产物
+dist/
+
+# 本地环境
+.env
+.env.local
+
+# 编辑器
+.vscode/
+.idea/
+
+# 日志
+*.log
+
+# Multica runtime / agent context（非项目代码）
+.agent_context/
+.claude/
+.multica/
+CLAUDE.md
